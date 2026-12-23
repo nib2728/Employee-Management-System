@@ -1,0 +1,14 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Compiled Java files
+out/
+target/
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+config.properties
